@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1008061213866",
+    "project_id": "five-book-store-pnl-e9743",
+    "storage_bucket": "five-book-store-pnl-e9743.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008061213866:android:76c46bf6519f99c824b4d3",
+        "android_client_info": {
+          "package_name": "com.example.five_book_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLRQOB5GyFmQLk3lPrxNdXvSD7aovl1vk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

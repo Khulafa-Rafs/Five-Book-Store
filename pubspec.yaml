@@ -1,0 +1,47 @@
+name: five_book_store
+description: Aplikasi Toko Buku Online Five Book Store - Projek Akhir Komputasi Seluler PNL.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  cloud_firestore: ^5.5.0
+  geolocator: ^13.0.2
+  google_maps_flutter: ^2.10.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo_app.png
+
+# Konfigurasi Otomatis Pengganti Logo APK Bawaan Flutter
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo_app.png"
+  min_sdk_android: 23
+  adaptive_icon_background: "#1A237E"
+  adaptive_icon_foreground: "assets/images/logo_app.png"
+
+# Konfigurasi Otomatis Native Splash Screen Saat APK Dibuka
+flutter_native_splash:
+  color: "#1A237E"
+  image: "assets/images/logo_app.png"
+  android_12:
+    color: "#1A237E"
+    image: "assets/images/logo_app.png"
